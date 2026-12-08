@@ -162,13 +162,15 @@ export const UfvMatrixTable: React.FC<UfvMatrixTableProps> = ({ onSelectCell }) 
             </p>
           </div>
 
-          <button
-            onClick={exportCsv}
-            className="inline-flex items-center space-x-2 bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm px-4 py-2.5 rounded-xl transition shadow-sm self-start md:self-auto"
-          >
-            <Download className="w-4 h-4 text-amber-400" />
-            <span>Exportar CSV Completo</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2 self-start md:self-auto">
+            <button
+              onClick={exportCsv}
+              className="inline-flex items-center space-x-2 bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm px-4 py-2.5 rounded-xl transition shadow-sm cursor-pointer"
+            >
+              <Download className="w-4 h-4 text-amber-400" />
+              <span>Exportar CSV</span>
+            </button>
+          </div>
         </div>
 
         {/* Filter Bar */}

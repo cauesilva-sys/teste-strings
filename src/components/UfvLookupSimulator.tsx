@@ -1,13 +1,13 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Search, Zap, Check, Copy, ArrowRight, Activity, Building2, User, Cpu, Info, FileSpreadsheet, Compass, ShieldCheck, Gauge, Layers, Filter } from 'lucide-react';
+import { Search, Zap, Check, Copy, ArrowRight, Activity, Building2, User, Cpu, Info, FileSpreadsheet, Compass, ShieldCheck, Gauge, Layers, Filter, Download } from 'lucide-react';
 import { UFV_MATRIX_DATA, UfvMatrixItem, getInversorLabel, getInversorShortLabel, getEstruturaInfo, getDemandaContratada, getPotenciaPico } from '../data/ufvData';
 import { getStringColorStyle } from '../utils/colorUtils';
 
 interface UfvLookupSimulatorProps {
-  onGoToFormulas: () => void;
+  onGoToFormulas?: () => void;
 }
 
-export const UfvLookupSimulator: React.FC<UfvLookupSimulatorProps> = ({ onGoToFormulas }) => {
+export const UfvLookupSimulator: React.FC<UfvLookupSimulatorProps> = () => {
   const [selectedSupervisor, setSelectedSupervisor] = useState<string>('ALL');
   const [selectedBrand, setSelectedBrand] = useState<string>('ALL');
   const [selectedUfvId, setSelectedUfvId] = useState<string>('1'); // PEP default
